@@ -1,0 +1,5 @@
+*.log
+*.csv
+.env
+rclone.conf
+__pycache__/
